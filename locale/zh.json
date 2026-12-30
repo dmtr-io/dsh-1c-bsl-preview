@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "1C 代码搜索与高亮",
+    "description": "在侧边栏文档预览中为 .bsl 和 .os 文件高亮 1C 语法，并添加 Ctrl+F 搜索、上一个/下一个匹配、区分大小写和全部匹配高亮。点击 .bsl 或 .os 文件时自动使用；停用插件后恢复纯文本预览。",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

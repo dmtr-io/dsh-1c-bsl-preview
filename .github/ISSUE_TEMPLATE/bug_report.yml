@@ -1,0 +1,65 @@
+name: Сообщение об ошибке
+description: Код отображается или ищется неверно, плагин не открывается или падает
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Не вставляйте реальные исходники 1С, персональные данные, ключи и полные логи.**
+        Используйте синтетический фрагмент. Для проблем безопасности см. [SECURITY.md](../../SECURITY.md)
+        и сообщайте приватно.
+  - type: input
+    id: dsh-version
+    attributes:
+      label: Версия DSH
+      placeholder: "например, 0.4.0-rc.1"
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Версия плагина
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: ОС и окружение
+      placeholder: "Windows 11, DSH Desktop"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: "1. Открыть .bsl файл\n2. Нажать Ctrl+F\n3. Увидеть ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое и фактическое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Синтетический фрагмент кода или файла
+      description: Минимальный пример, на котором воспроизводится проблема.
+      render: bsl
+  - type: textarea
+    id: logs
+    attributes:
+      label: Логи или сообщения консоли
+      description: Удалите реальные данные. Обычно достаточно текста ошибки и шагов.
+      render: text
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Подтверждение
+      options:
+        - label: Я удалил реальные исходники, персональные данные и секреты из отчёта
+          required: true
+        - label: Это не уязвимость безопасности (они идут через SECURITY.md)
+          required: true

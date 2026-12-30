@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "1C code search and highlighting",
+    "description": "Highlights 1C syntax in .bsl and .os files in the Sidebar document preview and adds Ctrl+F search with next/previous navigation, a match-case option, and all matches highlighted. Opens automatically when a .bsl or .os file is clicked; turning off the plugin restores the plain preview.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "dsh-1c-bsl-preview",
+  "version": "1.0.0",
+  "description": "1C:Enterprise (BSL/OneScript) syntax highlighting, Ctrl+F search, and copy in the DSH sidebar document preview.",
+  "type": "module",
+  "license": "MIT",
+  "author": "dmtr-io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmtr-io/dsh-1c-bsl-preview.git"
+  },
+  "homepage": "https://github.com/dmtr-io/dsh-1c-bsl-preview",
+  "bugs": {
+    "url": "https://github.com/dmtr-io/dsh-1c-bsl-preview/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "1c",
+    "1c-enterprise",
+    "bsl",
+    "onestript",
+    "syntax-highlighting",
+    "document-preview",
+    "sidebar"
+  ],
+  "scripts": {
+    "check": "node --check client.js && node --check index.js",
+    "test": "node test/bsl-preview.test.mjs && node test/manifest.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: bsl-preview
+      name: 'dsh-1c-bsl-preview'
+      config: {}
